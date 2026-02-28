@@ -1,0 +1,1689 @@
+.container {
+  width: 1920px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin: 0px auto;
+}
+.container .header {
+  width: 1500px;
+  height: 58px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.container .header .menu {
+  width: 28px;
+  height: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.container .header .menu .palka {
+  width: 18px;
+  border: 1px solid black;
+  height: 1px;
+  background-color: #000;
+  border-radius: 40%;
+}
+.container .header .preg {
+  width: 1px;
+  height: 35px;
+  background-color: #ccc;
+}
+.container .header .header-text {
+  width: 170px;
+  height: 31px;
+  font-size: 16px;
+}
+.container .header .header-text .let {
+  border-radius: 50%;
+  background-color: red;
+  padding: 2px 5px;
+  color: #fff;
+}
+.container .header .odin {
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+}
+.container .header .odin1 {
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  color: red;
+}
+.container .header .nomers {
+  width: 213px;
+  height: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  font-family: "Roboto", sans-serif;
+}
+.container .header .nomers .nomer {
+  width: 213px;
+  height: 28px;
+  font-weight: 700;
+  font-size: 24px;
+}
+.container .header .nomers .nomer2 {
+  width: 136px;
+  height: 19px;
+  font-weight: 400;
+  font-size: 15px;
+}
+.container .header .subscribe {
+  width: 210px;
+  height: 50px;
+  background-color: red;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+}
+.container .header .m {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: "Roboto", sans-serif;
+}
+.container .header .m .vniz {
+  margin-left: 10px;
+}
+.container .header .smiles {
+  width: 150px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .header:nth-child(2) {
+  justify-content: space-between;
+  width: 1472px;
+}
+.container .foto {
+  width: 1870px;
+  height: 600px;
+  position: relative;
+  overflow: hidden;
+}
+.container .foto .gray {
+  width: 1870px;
+  height: 600px;
+  background-color: rgba(161, 161, 161, 0.5);
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  z-index: 2;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.container .foto .gray .car1 {
+  top: 217px;
+  left: 1380px;
+  position: absolute;
+}
+.container .foto .gray .car2 {
+  position: absolute;
+  top: 230px;
+  left: 1165px;
+}
+.container .foto .gray .car3 {
+  position: absolute;
+  top: 225px;
+  left: 700px;
+}
+.container .foto .gray .left {
+  position: absolute;
+  left: 25px;
+  top: 283px;
+}
+.container .foto .gray .right {
+  position: absolute;
+  right: 25px;
+  top: 283px;
+}
+.container .foto .gray .empty {
+  width: 1400px;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  justify-content: space-around;
+  color: #000;
+  z-index: 999;
+}
+.container .foto .gray .empty .uved {
+  z-index: 999999;
+  color: #fff;
+  background-color: red;
+  width: 208px;
+  height: 29px;
+  border-radius: 33px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+}
+.container .foto .gray .empty .rasprodaja {
+  font-weight: 700;
+  font-size: 60px;
+  font-family: "Roboto", sans-serif;
+}
+.container .foto .gray .empty .rasprodaja .span {
+  display: block;
+}
+.container .foto .gray .empty .cena {
+  font-weight: 400;
+  font-size: 29px;
+  color: gray;
+  font-family: "Roboto", sans-serif;
+}
+.container .foto .gray .empty .tochki {
+  display: flex;
+  justify-content: space-between;
+  width: 130px;
+  align-items: center;
+  z-index: 999;
+  height: 10px;
+}
+.container .foto .gray .empty .tochki .tochka {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: gray;
+}
+.container .foto .gray .empty .tochki .tochka:nth-child(1) {
+  background-color: #fff;
+  border: 5px solid red;
+}
+.container .foto .fot {
+  width: 1222px;
+  height: 598px;
+  margin-left: 648px;
+  z-index: 1;
+}
+.container .foto .fot .hz {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.container .marks {
+  width: 1400px;
+  height: 370px;
+  background-color: #EFF0F0;
+  display: flex;
+  justify-content: space-around;
+  border-radius: 11px;
+  margin-top: 50px;
+}
+.container .marks .col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.container .marks .col .logot {
+  display: flex;
+  justify-content: space-between;
+  width: 140px;
+}
+.container .marks .col .logot .t {
+  width: 90px;
+  height: 38px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  font-family: "Roboto", sans-serif;
+}
+.container .marks .col2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-top: 20px;
+}
+.container .marks .col2 .logot {
+  display: flex;
+  justify-content: space-between;
+  width: 140px;
+}
+.container .marks .col2 .logot .t {
+  width: 90px;
+  height: 38px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+}
+.container .marks .regul {
+  width: 500px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.container .marks .regul .a {
+  font-weight: 900;
+  font-size: 24;
+  font-family: "Roboto", sans-serif;
+}
+.container .marks .regul .b {
+  width: 490px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .marks .regul .b .ci {
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+}
+.container .marks .regul .b .ic {
+  font-weight: 700;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+}
+.container .marks .regul .c {
+  width: 490px;
+  position: relative;
+}
+.container .marks .regul .c .spalka {
+  width: 490px;
+  border: 3px solid #E1E1E1;
+  background-color: #E1E1E1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 1;
+}
+.container .marks .regul .c .kpalka {
+  width: 54px;
+  border: 3px solid red;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+.container .marks .regul .c .ktochka {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: red;
+  position: absolute;
+  top: -4px;
+  left: 0;
+}
+.container .marks .regul .c .ktochka2 {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: red;
+  position: absolute;
+  top: -4px;
+  left: 54px;
+  z-index: 1000;
+}
+.container .marks .regul .d {
+  width: 490px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.container .marks .regul .d .t {
+  font-weight: 700;
+  font-size: 11px;
+  font-family: "Roboto", sans-serif;
+  color: #ADADB0;
+}
+.container .marks .regul .e {
+  width: 490px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .marks .regul .e .tk {
+  width: 237px;
+  height: 65px;
+  border-radius: 6px;
+  border: 1px solid #E1E1E1;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.container .marks .regul .e .tk .w {
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+}
+.container .marks .regul .f {
+  width: 490px;
+  height: 65px;
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #fff;
+  border-radius: 6px;
+}
+.container .pts {
+  width: 1394px;
+  height: 1064px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-content: center;
+  flex-wrap: wrap;
+  margin-top: 64px;
+}
+.container .pts .texte {
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Roboto", sans-serif;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 64px;
+}
+.container .pts .skodas {
+  width: 1394px;
+  height: 926px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.container .pts .skodas .skoda {
+  width: 446px;
+  height: 449px;
+  box-shadow: 0px 0px 13px gray;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  position: relative;
+}
+.container .pts .skodas .skoda .cenns {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+.container .pts .skodas .skoda .cenns .cenn1 {
+  font-weight: 700;
+  font-size: 22px;
+  font-family: "Roboto", sans-serif;
+}
+.container .pts .skodas .skoda .cenns .cenn2 {
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+}
+.container .pts .skodas .skoda .ts {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+.container .pts .skodas .skoda .mg {
+  position: absolute;
+  top: 33px;
+  left: 77px;
+  z-index: -1;
+}
+.container .pts .skodas .skoda .tashka {
+  position: absolute;
+  top: 135px;
+  left: 155px;
+}
+.container .pts .skodas .skoda .figures {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.container .pts .skodas .skoda .figures .figure1 {
+  width: 140px;
+  height: 50px;
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  border-radius: 15px;
+}
+.container .pts .skodas .skoda .figures .figure2 {
+  width: 140px;
+  height: 50px;
+  background-color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  border-radius: 15px;
+}
+.container .pts .skodas .skoda .figures .figure3 {
+  width: 140px;
+  height: 50px;
+  background-color: #333333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  border-radius: 15px;
+}
+.container .pts .skodas .skoda .ghpz {
+  width: 100%;
+}
+.container .pts .skodas .skoda .ghpz .hpz {
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-left: 25px;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz {
+  width: 120px;
+  height: 32px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz .p {
+  width: 32px;
+  height: 32px;
+  background-color: #000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz .pt {
+  font-weight: 400;
+  font-size: 13px;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz .pt .fn {
+  display: block;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz .pt .nspan {
+  display: block;
+  color: red;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz2 {
+  width: 95px;
+  height: 32px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz2 .p {
+  width: 32px;
+  height: 32px;
+  background-color: #000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz2 .pt {
+  font-weight: 400;
+  font-size: 13px;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz2 .pt .fn {
+  display: block;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz2 .pt .nspan {
+  display: block;
+  color: red;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz3 {
+  width: 95px;
+  height: 32px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz3 .p {
+  width: 32px;
+  height: 32px;
+  background-color: #000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz3 .pt {
+  font-weight: 400;
+  font-size: 13px;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz3 .pt .fn {
+  display: block;
+}
+.container .pts .skodas .skoda .ghpz .hpz .phz3 .pt .nspan {
+  display: block;
+  color: red;
+}
+.container .pts .skodas .skoda .emblem {
+  width: 400px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .pts .skodas .skoda .emblem .g {
+  font-weight: 700;
+  font-size: 27px;
+  font-family: "Roboto", sans-serif;
+}
+.container .pts .skodas .skoda .emblem .g .span {
+  display: block;
+}
+.container .pts .mproject {
+  width: 100%;
+  height: 28px;
+  display: flex;
+  justify-content: flex-start;
+}
+.container .pts .mproject .predloj {
+  width: 270px;
+  height: 28px;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 25px;
+}
+.container .pts .mproject .predloj .rpr {
+  width: 160px;
+  height: 28px;
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+  font-family: "Roboto", sans-serif;
+}
+.container .pts .mproject .predloj .wpr {
+  font-weight: 600;
+  font-size: 12px;
+  font-family: "Roboto", sans-serif;
+  color: red;
+}
+.container .pts .mproject .predloj .wpr .span {
+  display: block;
+}
+.container .knopoch {
+  width: 312px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  font-size: 16px;
+  background-color: red;
+  color: #fff;
+  margin-top: 31px;
+  font-family: "Roboto", sans-serif;
+  border-radius: 6px;
+}
+.container .mmmcont {
+  width: 1400px;
+  height: 800px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.container .mmmcont .mmmheader {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.container .mmmcont .mmmheader .mmmleft {
+  width: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.container .mmmcont .mmmheader .mmmleft .podb1 {
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Roboto", sans-serif;
+  height: 47px;
+}
+.container .mmmcont .mmmheader .mmmleft .podb2 {
+  width: 132px;
+  height: 35px;
+  background-color: red;
+  border-radius: 11px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  color: #fff;
+}
+.container .mmmcont .mmmdiv {
+  width: 100%;
+  height: 317px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .mmmcont .mmmdiv .cart1 {
+  width: 447px;
+  height: 317px;
+  border-radius: 25px;
+  position: relative;
+}
+.container .mmmcont .mmmdiv .cart1 .h1 {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 25px;
+}
+.container .mmmcont .mmmdiv .cart1 .manytext {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  position: absolute;
+  bottom: 40px;
+}
+.container .mmmcont .mmmdiv .cart1 .manytext .mmmtext1 {
+  font-weight: 700;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  color: white;
+}
+.container .mmmcont .mmmdiv .cart1 .manytext .mmmtext1 .h2 {
+  display: block;
+}
+.container .mmmcont .mmmdiv .cart1 .manytext .mmmtext2 {
+  width: 142px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: red;
+  color: #fff;
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  border-radius: 6px;
+}
+.container .mmmcont .mmmfooter {
+  width: 100%;
+  height: 328px;
+  background-color: #000;
+  display: flex;
+  border-radius: 25px;
+}
+.container .mmmcont .mmmfooter .oct {
+  width: 926px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.container .mmmcont .mmmfooter .oct .footertext {
+  color: #fff;
+  font-weight: 900;
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+}
+.container .mmmcont .mmmfooter .oct .footertext2 {
+  color: #fff;
+  font-weight: 400;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+}
+.container .mmmcont .mmmfooter .oct .footerknop {
+  width: 800px;
+  height: 65px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .mmmcont .mmmfooter .oct .footerknop .footertel {
+  width: 369px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 6px;
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+}
+.container .mmmcont .mmmfooter .oct .footerknop .footermknop {
+  width: 369px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: red;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  color: #fff;
+}
+.container .mmmcont .mmmfooter .oct .footermtext {
+  font-weight: 400;
+  font-size: 13px;
+  font-family: "Roboto", sans-serif;
+  color: gray;
+}
+.container .vmmmcont {
+  width: 1400px;
+  height: 290px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.container .vmmmcont .mmmheader {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.container .vmmmcont .mmmheader .mmmleft {
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.container .vmmmcont .vmmmdiv {
+  width: 100%;
+  height: 196px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .vmmmcont .vmmmdiv .carta1 {
+  width: 447px;
+  height: 196px;
+  position: relative;
+}
+.container .vmmmcont .vmmmdiv .carta1 .h1 {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 25px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.container .vmmmcont .vmmmdiv .carta1 .blur {
+  width: 263px;
+  height: 120%;
+  position: absolute;
+  top: -20px;
+  left: -40px;
+  background-color: rgb(239, 240, 240);
+  filter: blur(15px);
+  border-radius: 60px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.container .vmmmcont .vmmmdiv .carta1 .gmmmtext {
+  width: 397px;
+  height: 100%;
+  position: relative;
+  left: 10px;
+  top: 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.container .vmmmcont .vmmmdiv .carta1 .gmmmtext .zh {
+  font-weight: 700;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+}
+.container .vmmmcont .vmmmdiv .carta1 .gmmmtext .zh2 {
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  color: gray;
+}
+.container .vmmmcont .vmmmdiv .carta1 .gmmmtext .tik {
+  width: 142px;
+  height: 40px;
+  background-color: rgb(194, 194, 196);
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+}
+.container .fgh {
+  width: 1870px;
+  height: 785px;
+  background-color: rgb(239, 240, 240);
+  border-radius: 25px;
+  margin-top: 53px;
+  position: relative;
+}
+.container .fgh .mmmleft {
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  top: 81px;
+  left: 236px;
+}
+.container .fgh .jkl {
+  width: 923px;
+  height: 92px;
+  background-color: rgb(194, 194, 196);
+  border-radius: 25px;
+  position: relative;
+  top: 165px;
+  left: 236px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.container .fgh .jkl .zxc {
+  width: 280px;
+  height: 46px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  border-radius: 6px;
+}
+.container .fgh .nakcar {
+  top: 282px;
+  left: 236px;
+  position: absolute;
+}
+.container .fgh .wer {
+  top: 547px;
+  left: 236px;
+  position: absolute;
+  height: 23px;
+  display: flex;
+  justify-content: space-between;
+  width: 424px;
+}
+.container .fgh .wer .nol {
+  width: 78px;
+  height: 23px;
+  font-weight: 900;
+  font-size: 16px;
+  background-color: rgb(173, 173, 176);
+  font-family: "Roboto", sans-serif;
+  border-radius: 30px;
+  text-align: center;
+  color: #fff;
+}
+.container .fgh .ert {
+  width: 424px;
+  height: 1px;
+  border: 3px solid rgb(225, 225, 225);
+  background-color: rgb(225, 225, 225);
+  position: absolute;
+  top: 590px;
+  left: 236px;
+}
+.container .fgh .rty {
+  width: 424px;
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  top: 599px;
+  left: 236px;
+}
+.container .fgh .rty .tyu {
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  color: rgb(173, 173, 176);
+}
+.container .fgh .rty .tyu .vbn {
+  display: block;
+}
+.container .fgh .rty .yui {
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  color: rgb(173, 173, 176);
+  text-align: end;
+}
+.container .fgh .rty .yui .vbn {
+  display: block;
+}
+.container .fgh .uio {
+  width: 447px;
+  height: 485px;
+  top: 165px;
+  left: 1189px;
+  position: absolute;
+  background-color: #fff;
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+.container .fgh .uio .iop {
+  font-weight: 700;
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+  width: 387px;
+  height: 81px;
+  text-align: start;
+}
+.container .fgh .uio .iop .sop {
+  display: block;
+  color: red;
+}
+.container .fgh .uio .opa {
+  width: 387px;
+  height: 65px;
+  border: 1px solid rgb(225, 225, 225);
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container .fgh .uio .n {
+  width: 387px;
+  height: 65px;
+  font-weight: 700;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: red;
+  color: #fff;
+}
+.container .fgh .uio .pas {
+  color: rgb(115, 115, 115);
+  width: 387px;
+  text-align: center;
+  font-weight: 400;
+  font-size: 13px;
+  font-family: "Roboto", sans-serif;
+}
+.container .fgh .b {
+  width: 446px;
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  top: 301px;
+  left: 713px;
+  align-items: center;
+}
+.container .fgh .b .ci {
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+}
+.container .fgh .b .ic {
+  font-weight: 400;
+  font-size: 36px;
+  font-family: "Roboto", sans-serif;
+}
+.container .fgh .c {
+  width: 446px;
+  position: absolute;
+  top: 355px;
+  left: 713px;
+}
+.container .fgh .c .spalka {
+  width: 446px;
+  border: 3px solid #E1E1E1;
+  background-color: #E1E1E1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 1;
+}
+.container .fgh .c .ktochka {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: red;
+  position: absolute;
+  top: -4px;
+  left: 0;
+  z-index: 2;
+}
+.container .fgh .d {
+  width: 446px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: absolute;
+  top: 383px;
+  left: 713px;
+}
+.container .fgh .d .t {
+  font-weight: 700;
+  font-size: 11px;
+  font-family: "Roboto", sans-serif;
+  color: #ADADB0;
+}
+.container .fgh .bs {
+  width: 446px;
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  top: 430px;
+  left: 713px;
+  align-items: center;
+}
+.container .fgh .bs .cis {
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+}
+.container .fgh .bs .ics {
+  font-weight: 400;
+  font-size: 36px;
+  font-family: "Roboto", sans-serif;
+}
+.container .fgh .cs {
+  width: 446px;
+  position: absolute;
+  top: 484px;
+  left: 713px;
+}
+.container .fgh .cs .spalkas {
+  width: 446px;
+  border: 3px solid #E1E1E1;
+  background-color: #E1E1E1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 1;
+}
+.container .fgh .cs .ktochkas {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: red;
+  position: absolute;
+  top: -4px;
+  left: 0;
+  z-index: 2;
+}
+.container .fgh .ds {
+  width: 446px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: absolute;
+  top: 507px;
+  left: 713px;
+}
+.container .fgh .ds .ts {
+  font-weight: 700;
+  font-size: 11px;
+  font-family: "Roboto", sans-serif;
+  color: #ADADB0;
+}
+.container .fgh .asd {
+  width: 446px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 585px;
+  left: 714px;
+}
+.container .fgh .asd .sdf {
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+}
+.container .fgh .asd .sdf .mers {
+  display: block;
+}
+.container .fgh .asd .dfg {
+  width: 250px;
+  height: 65px;
+  border: 1px solid rgb(225, 225, 225);
+  border-radius: 6px;
+  background-color: #fff;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(173, 173, 176);
+}
+.container .banki {
+  width: 1400px;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.container .banki .bankit {
+  width: 1400px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Roboto", sans-serif;
+}
+.container .banki .emblems {
+  width: 1400px;
+  height: 145px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .banki .emblems .img {
+  width: 327px;
+  height: 133px;
+  background-color: rgb(239, 240, 240);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container .otzivi {
+  width: 1400px;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 100px;
+}
+.container .otzivi .otzivit {
+  width: 1400px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Roboto", sans-serif;
+}
+.container .otzivi .mesto {
+  width: 1400px;
+  height: 145px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .otzivi .mesto .mesto1 {
+  width: 684px;
+  height: 145px;
+  background-color: rgb(239, 240, 240);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 10px;
+}
+.container .otzivi .mesto .mesto1 .logm {
+  width: 224px;
+  height: 67px;
+  display: flex;
+  flex-direction: column;
+  font-weight: 400;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+  color: rgb(173, 173, 176);
+}
+.container .otzivi .mesto .mesto1 .rekm {
+  width: 125px;
+  height: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+}
+.container .otzivi .mesto .mesto1 .green {
+  width: 123px;
+  height: 73px;
+  background-color: rgb(85, 188, 107);
+  color: #fff;
+  font-weight: 400;
+  font-size: 43px;
+  font-family: "Roboto", sans-serif;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container .rekom {
+  width: 1400px;
+  height: 145px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container .rekom .reki {
+  width: 327px;
+  height: 145px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  box-shadow: 0px 0px 50px rgba(133, 147, 159, 0.3);
+  border-radius: 10px;
+  align-items: center;
+}
+.container .rekom .reki .rekit {
+  font-weight: 900;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  width: 283px;
+}
+.container .rekom .reki .rekimt {
+  font-weight: 400;
+  font-size: 18px;
+  color: rgb(173, 173, 176);
+  width: 283px;
+}
+.container .rekom .reki .reyt {
+  width: 283px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+}
+.container .rekom .reki .reyt .greyt {
+  width: 40px;
+  height: 24px;
+  border-radius: 4px;
+  background-color: rgb(85, 188, 107);
+  color: #fff;
+  font-weight: 400;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container .otzivi2 {
+  width: 1400px;
+  height: 680px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 90px;
+}
+.container .otzivi2 .otzivit2 {
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Roboto", sans-serif;
+}
+.container .otzivi2 .sergeys {
+  width: 1400px;
+  height: 585px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .otzivi2 .sergeys .sergey {
+  width: 447px;
+  height: 585px;
+  display: flex;
+  flex-direction: column;
+}
+.container .otzivi2 .sergeys .sergey .sergee {
+  width: 447px;
+  height: 291px;
+  background-color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  position: relative;
+}
+.container .otzivi2 .sergeys .sergey .sergee .imgen {
+  position: absolute;
+  top: 112px;
+  left: 189.5px;
+}
+.container .otzivi2 .sergeys .sergey .sergeyt {
+  width: 447px;
+  height: 294px;
+  background-color: rgb(242, 242, 242);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-weight: 700;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  flex-direction: column;
+}
+.container .otzivi2 .sergeys .sergey .sergeyt .vasya {
+  font-weight: 700;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  width: 387px;
+}
+.container .otzivi2 .sergeys .sergey .sergeyt .sergeymoret {
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  color: rgb(115, 115, 115);
+  width: 387px;
+}
+.container .otzivi2 .sergeys .sergey .sergeyt .bsergeymore {
+  width: 387px;
+}
+.container .otzivi2 .sergeys .sergey .sergeyt .bsergeymore .sergeymore {
+  width: 188px;
+  height: 36px;
+  background-color: rgb(225, 225, 225);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 20px;
+}
+.container .histori {
+  width: 924px;
+  height: 785px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 100px;
+}
+.container .histori .historit {
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Roboto", sans-serif;
+}
+.container .histori .historimoret {
+  width: 924px;
+  height: 82px;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  text-align: center;
+  color: rgb(115, 115, 115);
+}
+.container .histori .historif {
+  width: 924px;
+  height: 573px;
+  position: relative;
+}
+.container .histori .historif .yt {
+  position: absolute;
+  top: 253px;
+  left: 428.5px;
+}
+.container .blog {
+  width: 1400px;
+  height: 390px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 100px;
+}
+.container .blog .blogt {
+  width: 1400px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container .blog .blogt .vbn {
+  width: 250px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Roboto", sans-serif;
+}
+.container .blog .blogt .vbn .bnm {
+  width: 132px;
+  height: 35px;
+  background-color: red;
+  color: #fff;
+  border-radius: 11px;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container .blog .kartochs {
+  width: 1400px;
+  height: 280px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .blog .kartochs .kartoch {
+  width: 328px;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.container .blog .kartochs .kartoch .kartocht {
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  color: rgb(173, 173, 176);
+}
+.container .blog .kartochs .kartoch .kartochmoret {
+  font-weight: 700;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+}
+.container .razdeli {
+  width: 1400px;
+  display: flex;
+  margin-top: 100px;
+}
+.container .razdeli .mrazdeli {
+  width: 400px;
+  display: flex;
+  justify-content: space-between;
+}
+.container .razdeli .mrazdeli .raz {
+  font-weight: 700;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+}
+.container .razdeli .mrazdeli .vnm {
+  color: red;
+  height: 32px;
+  border-bottom: 3px solid red;
+}
+.container .infa {
+  width: 1400px;
+  height: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+.container .infa .infat {
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Roboto", sans-serif;
+}
+.container .infa .infamoret {
+  font-weight: 400;
+  font-size: 16px;
+  color: rgb(115, 115, 115);
+  font-family: "Roboto", sans-serif;
+}
+.container .maps {
+  width: 1870px;
+  height: 570px;
+  position: relative;
+  margin-top: 100px;
+}
+.container .maps .ost {
+  width: 401px;
+  height: 258px;
+  border-radius: 15px;
+  position: absolute;
+  top: 107px;
+  left: 1234px;
+  background-color: #fff;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+.container .maps .ost .most {
+  width: 331px;
+  height: 258px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.container .maps .ost .most .nomer {
+  width: 180px;
+  height: 38px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container .maps .ost .most .nomer .img {
+  width: 23px;
+  height: 23px;
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+.container .maps .ost .most .nomer .homer {
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 38px;
+  justify-content: space-between;
+}
+.container .maps .ost .most .nomer .homer .bomer {
+  display: block;
+}
+.container .maps .ost .most .time {
+  width: 250px;
+  height: 23px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  align-items: center;
+}
+.container .maps .ost .most .time .img {
+  width: 23px;
+  height: 23px;
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+.container .maps .ost .most .mesto {
+  width: 298px;
+  height: 23px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+}
+.container .maps .ost .most .mesto .locate {
+  width: 23px;
+  height: 23px;
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+.container .maps .ost .most .help {
+  width: 244px;
+  height: 53px;
+  background-color: red;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container .gfooter {
+  width: 1870px;
+  height: 755px;
+  background-color: rgb(38, 38, 38);
+  display: flex;
+  justify-content: center;
+  z-index: 2;
+  margin-top: -20px;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+}
+.container .gfooter .footer {
+  width: 1400px;
+  height: 755px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container .gfooter .footer .clo {
+  width: 328px;
+  display: flex;
+  flex-direction: column;
+}
+.container .gfooter .footer .clo .w {
+  font-weight: 900;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  color: #fff;
+}
+.container .gfooter .footer .clo .xc {
+  color: yellow;
+}
+.container .gfooter .footer .clo .x {
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  color: rgb(115, 115, 115);
+  margin-bottom: 32px;
+  line-height: 200%;
+}/*# sourceMappingURL=style.css.map */
